@@ -167,7 +167,7 @@ A Nord theme for MangaWorld: home, archive and filters, manga pages, the chapter
 - File: [`mangaworld-nord.user.css`](mangaworld-nord.user.css)
 - Install: open the [raw file](https://raw.githubusercontent.com/SignorBananone/userstyles/main/mangaworld-nord.user.css) with Stylus installed. Not on userstyles.world yet.
 
-MangaWorld is built on Bootstrap 4 with fixed colours, so most of the style is generated: every colour declaration in the site's stylesheets (home, archive, manga, reader and login pages) is moved to the palette by kind and colour, with the site's orange becoming Nord orange. Hand-written rules follow for fields, menus, filled buttons and the logo, whose SVG is used as a mask so the word and the stripes take the palette colours. The reader's own dark mode (the moon button) looks the same as the normal one. The site often moves to a new domain, so any `mangaworld.<domain>` address is matched; the adult sister site is not.
+Since its November 2026 redesign MangaWorld takes every colour from a set of CSS variables, with a second set for its light mode; the style maps both sets to the palette, so the palette chosen in the options decides the colours and the site's sun/moon button no longer changes them. The site's orange becomes Nord orange, and the type labels (manga, manhwa, manhua ...) take palette colours. The logo's SVG is used as a mask, so the word and the stripes take the palette colours. Profile decorations chosen by the user (bands, rings, tints), the reader's paper choices and the Telegram card keep their own colours. The site often moves to a new domain, so any `mangaworld.<domain>` address is matched; the adult sister site is not.
 
 ## UniBG eLearning Nord
 
